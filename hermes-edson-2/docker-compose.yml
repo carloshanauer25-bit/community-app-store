@@ -1,19 +1,14 @@
 services:
-  app_proxy:
-    environment:
-      APP_HOST: hermes-edson-2_web_1
-      APP_PORT: 9120
-
   web:
     image: nousresearch/hermes-agent:latest
+    container_name: hermes-edson-2
     restart: unless-stopped
-    init: true
-    stop_grace_period: 1m
-    shm_size: "1g"
-    command: ["webapp", "--host", "0.0.0.0", "--port", "9120"]
-    volumes:
-      - ${APP_DATA_DIR}/data:/opt/data
     environment:
-      HERMES_UID: "1000"
-      HERMES_GID: "1000"
-      HERMES_UMBREL_APP_PROXY_AUTH: "1"
+      - WEBUI_URL=http://10.21.0.1:18793
+    volumes:
+      - ./data:/opt/data
+    ports:
+      - "18793:9120"
+    command: ["sh", "-c", "printf '%s\n' "$HERMES_DASHBOARD_BASIC_AUTH_PASSWORD" | hermes webapp password --username edson --password-stdin && exec hermes webapp --host 0.0.0.0 --port 9120"]
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
