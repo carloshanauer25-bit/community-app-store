@@ -1,1 +1,24 @@
-manifestVersion: 1.1id: hermes-edson-2storage:  dataRoot: dataname: Hermes Edsontagline: Latest Hermes Agent, separate instanceicon: https://raw.githubusercontent.com/carloshanauer25-bit/community-app-store/main/hermes-edson/icon.svgcategory: aiversion: "1.0.0"port: 18793path: /description: >-  A from-scratch Umbrel app for a separate Hermes Agent instance. It runs the  official Hermes image with its own data directory and the browser Webapp on  port 9120, independent of your main Hermes and the old store app.developer: Nous Researchwebsite: https://hermes-agent.nousresearch.comsubmitter: NotPEDRAsubmission: https://github.com/carloshanauer25-bit/community-app-storerepo: https://github.com/NousResearch/hermes-agentsupport: https://github.com/NousResearch/hermes-agent/issuesgallery: []releaseNotes: From-scratch build using the official Hermes image and Webapp.dependencies: []
+manifestVersion: 1.1
+id: hermes-edson-2
+storage:
+  dataRoot: data
+name: Hermes Edson
+tagline: Latest Hermes Agent, separate instance
+icon: https://raw.githubusercontent.com/carloshanauer25-bit/community-app-store/main/hermes-edson/icon.svg
+category: ai
+version: "1.0.0"
+port: 18793
+path: /
+description: >-
+  A from-scratch Umbrel app for a separate Hermes Agent instance. It runs the
+  official Hermes image with its own data directory and the browser Webapp on
+  port 9120, independent of your main Hermes and the old store app.
+developer: Nous Research
+website: https://hermes-agent.nousresearch.com
+submitter: NotPEDRA
+submission: https://github.com/carloshanauer25-bit/community-app-store
+repo: https://github.com/NousResearch/hermes-agent
+support: https://github.com/NousResearch/hermes-agent/issues
+gallery: []
+releaseNotes: From-scratch build using the official Hermes image and Webapp.
+dependencies: []
