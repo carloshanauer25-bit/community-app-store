@@ -5,7 +5,10 @@ services:
     restart: unless-stopped
     init: true
     environment:
-      - WEBUI_URL=http://10.21.0.1:18793
+      WEBUI_URL: http://10.21.0.1:18793
+      HERMES_DASHBOARD_BASIC_AUTH_USERNAME: edson
+      HERMES_DASHBOARD_BASIC_AUTH_PASSWORD: vks3wpmCtGYssbgi7XQGoUF4
+      HERMES_DASHBOARD_BASIC_AUTH_SECRET: c121596e7034571578301884f55e66006610c8510ee88d7313bd87de27c025df
     volumes:
       - ./data:/opt/data
     ports:
