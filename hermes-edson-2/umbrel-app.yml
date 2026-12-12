@@ -6,7 +6,7 @@ name: Hermes Edson
 tagline: Latest Hermes Agent, separate instance
 icon: https://raw.githubusercontent.com/carloshanauer25-bit/community-app-store/main/hermes-edson/icon.svg
 category: ai
-version: "1.0.12"
+version: "1.0.13"
 port: 18793
 path: /
 description: >-
