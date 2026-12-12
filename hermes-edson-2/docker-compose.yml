@@ -14,9 +14,9 @@ services:
       - sh
       - -c
       - |
-        read PW < /proc/sys/kernel/random/uuid
+PW=*** $(openssl rand -base64 24)
         if [ -z "$PW" ]; then
-          echo "Empty password from kernel uuid" >&2
+          echo "Empty password from openssl" >&2
           exit 1
         fi
         echo "Edson Webapp password: $PW" >&2
