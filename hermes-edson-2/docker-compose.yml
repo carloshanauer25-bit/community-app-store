@@ -14,13 +14,9 @@ services:
       - sh
       - -c
       - |
-        if [ -f /opt/data/webapp-password ]; then
-          PW=*** /opt/data/webapp-password)"
-        else
-          PW=*** rand -base64 24)"
-          printf '%s\n' "$PW" > /opt/data/webapp-password
-          echo "Edson Webapp password: $PW" >&2
-        fi
+        PW=*** rand -base64 24)
+        printf '%s\n' "$PW" > /opt/data/webapp-password
+        echo "Edson Webapp password: $PW" >&2
         printf '%s\n' "$PW" | hermes webapp password --username edson --password-stdin
         exec hermes webapp --host 0.0.0.0 --port 9120
     extra_hosts:
