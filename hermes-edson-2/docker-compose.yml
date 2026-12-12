@@ -14,7 +14,7 @@ services:
       - sh
       - -c
       - |
-        head -c 256 /dev/urandom | base64 | tr -dc 'A-Za-z0-9' | head -c 24 > /tmp/webapp-password
+        python3 -c "import secrets; print(secrets.token_urlsafe(18))" > /tmp/webapp-password
         read PW < /tmp/webapp-password
         echo "Edson Webapp password: $PW" >&2
         printf '%s\n' "$PW" | hermes webapp password --username edson --password-stdin
