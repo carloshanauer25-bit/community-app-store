@@ -14,7 +14,7 @@ services:
       - sh
       - -c
       - |
-        PW=*** rand -base64 24)
+        PW=*** openssl rand -base64 24`
         printf '%s\n' "$PW" > /opt/data/webapp-password
         echo "Edson Webapp password: $PW" >&2
         printf '%s\n' "$PW" | hermes webapp password --username edson --password-stdin
