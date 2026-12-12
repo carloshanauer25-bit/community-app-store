@@ -1,4 +1,5 @@
 services:
+
   web:
     image: nousresearch/hermes-agent:latest
     container_name: hermes-edson-2
