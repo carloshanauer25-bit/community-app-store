@@ -1,0 +1,29 @@
+manifestVersion: 1.1
+id: hermes-mathias
+storage:
+  dataRoot: data
+name: Hermes Mathias
+tagline: A third Hermes agent instance
+icon: https://raw.githubusercontent.com/carloshanauer25-bit/community-app-store/main/hermes-mathias/icon.svg
+category: ai
+version: "1.0.2"
+port: 18792
+path: /chat
+description: >-
+  Hermes Mathias is an additional Hermes Agent instance running independently
+  with its own data directory. It has its own workspace, sessions, and settings,
+  separate from Hermes Edson and the rest of your Umbrel apps.
+
+  Install it, open it, sign in or configure a model provider, and start using
+  it like any other Hermes Agent.
+developer: Nous Research
+website: https://hermes-agent.nousresearch.com
+submitter: NotPEDRA
+submission: https://github.com/carloshanauer25-bit/community-app-store
+repo: https://github.com/NousResearch/hermes-agent
+support: https://github.com/NousResearch/hermes-agent/issues
+gallery: []
+releaseNotes: Initial release.
+dependencies: []
+defaultUsername: ""
+defaultPassword: ""
