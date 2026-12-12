@@ -6,9 +6,6 @@ services:
     init: true
     environment:
       WEBUI_URL: http://10.21.0.1:18793
-      HERMES_DASHBOARD_BASIC_AUTH_USERNAME: edson
-      HERMES_DASHBOARD_BASIC_AUTH_PASSWORD: vks3wpmCtGYssbgi7XQGoUF4
-      HERMES_DASHBOARD_BASIC_AUTH_SECRET: c121596e7034571578301884f55e66006610c8510ee88d7313bd87de27c025df
     volumes:
       - ./data:/opt/data
     ports:
@@ -17,7 +14,7 @@ services:
       - sh
       - -c
       - |
-        echo "$HERMES_DASHBOARD_BASIC_AUTH_PASSWORD" | hermes webapp password --username edson --password-stdin
+        echo "$HERMES_DASHBOARD_BASIC_AUTH_PASSWORD" | hermes webapp password --username "${HERMES_DASHBOARD_BASIC_AUTH_USERNAME:-edson}" --password-stdin
         exec hermes webapp --host 0.0.0.0 --port 9120
     extra_hosts:
       - "host.docker.internal:host-gateway"
