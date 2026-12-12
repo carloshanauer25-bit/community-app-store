@@ -1,0 +1,10 @@
+version: "3.7"
+
+services:
+  hermes-edson:
+    image: ghcr.io/lobehub/hermes-agent:latest
+    restart: unless-stopped
+    ports:
+      - "11435:11434"
+    volumes:
+      - /data/hermes-edson:/root/.hermes
