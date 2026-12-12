@@ -14,13 +14,13 @@ services:
       - sh
       - -c
       - |
-PW=*** $(openssl rand -base64 24)
-        if [ -z "$PW" ]; then
+        PW=$$(openssl rand -base64 24)
+        if [ -z "$$PW" ]; then
           echo "Empty password from openssl" >&2
           exit 1
         fi
-        echo "Edson Webapp password: $PW" >&2
-        printf '%s\n' "$PW" | hermes webapp password --username edson --password-stdin
+        echo "Edson Webapp password: $$PW" >&2
+        printf '%s\n' "$$PW" | hermes webapp password --username edson --password-stdin
         exec hermes webapp --host 0.0.0.0 --port 9120
     extra_hosts:
       - "host.docker.internal:host-gateway"
