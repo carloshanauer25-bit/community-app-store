@@ -1,0 +1,8 @@
+{
+  "id": "community-app-store",
+  "name": "Community App Store",
+  "apps": [
+    "hermes-edson",
+    "hermes-mathias"
+  ]
+}
