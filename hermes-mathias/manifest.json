@@ -1,0 +1,12 @@
+{
+  "id": "hermes-mathias",
+  "name": "Hermes Mathias",
+  "category": "AI",
+  "version": "1.0.0",
+  "tagline": "A third Hermes agent instance",
+  "description": "Hermes Mathias is an additional Hermes Agent instance running independently with its own data directory.",
+  "developer": "You",
+  "website": "https://github.com/yourrepo",
+  "icon": "icon.png",
+  "port": 11436
+}
