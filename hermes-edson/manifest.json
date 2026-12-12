@@ -1,0 +1,12 @@
+{
+  "id": "hermes-edson",
+  "name": "Hermes Edson",
+  "category": "AI",
+  "version": "1.0.0",
+  "tagline": "A second Hermes agent instance",
+  "description": "Hermes Edson is an additional Hermes Agent instance running independently with its own data directory.",
+  "developer": "You",
+  "website": "https://github.com/yourrepo",
+  "icon": "icon.png",
+  "port": 11435
+}
